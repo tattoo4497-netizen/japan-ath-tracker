@@ -1,0 +1,204 @@
+{
+  "last_updated": "2026-11-30",
+  "last_updated_time": "14:45",
+  "stocks": {
+    "NAG:1438": {
+      "name": "岐阜造園",
+      "price": 2800,
+      "change": 99.15,
+      "volume": 200,
+      "sector": "Commercial Services",
+      "consecutive_days": 1,
+      "last_date": "2026-11-30"
+    },
+    "6809": {
+      "name": "ＴＯＡ",
+      "price": 1924,
+      "change": 6.3,
+      "volume": 276700,
+      "sector": "Electronic Technology",
+      "consecutive_days": 1,
+      "last_date": "2026-11-30"
+    },
+    "3402": {
+      "name": "東レ",
+      "price": 1460.5,
+      "change": 5.0,
+      "volume": 4110300,
+      "sector": "Process Industries",
+      "consecutive_days": 1,
+      "last_date": "2026-11-30"
+    },
+    "4588": {
+      "name": "オンコリスバイオファーマ",
+      "price": 8840,
+      "change": 3.03,
+      "volume": 1229500,
+      "sector": "Health Technology",
+      "consecutive_days": 1,
+      "last_date": "2026-11-30"
+    },
+    "1939": {
+      "name": "四電工",
+      "price": 2508,
+      "change": 2.96,
+      "volume": 181300,
+      "sector": "Industrial Services",
+      "consecutive_days": 1,
+      "last_date": "2026-11-30"
+    },
+    "367A": {
+      "name": "プリモグローバルホールディングス",
+      "price": 3405,
+      "change": 2.71,
+      "volume": 61700,
+      "sector": "Distribution Services",
+      "consecutive_days": 1,
+      "last_date": "2026-11-30"
+    },
+    "4088": {
+      "name": "エア・ウォーター",
+      "price": 3240,
+      "change": 2.69,
+      "volume": 216000,
+      "sector": "Process Industries",
+      "consecutive_days": 1,
+      "last_date": "2026-11-30"
+    },
+    "8725": {
+      "name": "ＭＳ＆ＡＤインシュアランスグループホールディングス",
+      "price": 5524,
+      "change": 2.52,
+      "volume": 1895500,
+      "sector": "Finance",
+      "consecutive_days": 1,
+      "last_date": "2026-11-30"
+    },
+    "4635": {
+      "name": "東京インキ",
+      "price": 2639,
+      "change": 1.73,
+      "volume": 50500,
+      "sector": "Process Industries",
+      "consecutive_days": 1,
+      "last_date": "2026-11-30"
+    },
+    "6794": {
+      "name": "フォスター電機",
+      "price": 4790,
+      "change": 1.7,
+      "volume": 138900,
+      "sector": "Consumer Durables",
+      "consecutive_days": 1,
+      "last_date": "2026-11-30"
+    },
+    "8158": {
+      "name": "ソーダニッカ",
+      "price": 1523,
+      "change": 0.79,
+      "volume": 58300,
+      "sector": "Distribution Services",
+      "consecutive_days": 1,
+      "last_date": "2026-11-30"
+    },
+    "6062": {
+      "name": "チャーム・ケア・コーポレーション",
+      "price": 1966,
+      "change": 0.05,
+      "volume": 231900,
+      "sector": "Health Services",
+      "consecutive_days": 1,
+      "last_date": "2026-11-30"
+    },
+    "7680": {
+      "name": "軽自動車館",
+      "price": 3190,
+      "change": 0,
+      "volume": 200,
+      "sector": "Retail Trade",
+      "consecutive_days": 1,
+      "last_date": "2026-11-30"
+    },
+    "1438": {
+      "name": "岐阜造園",
+      "price": 2759,
+      "change": 0,
+      "volume": 19400,
+      "sector": "Commercial Services",
+      "consecutive_days": 1,
+      "last_date": "2026-11-30"
+    },
+    "507A": {
+      "name": "Ｐ−デジタルナレッジ",
+      "price": 2156,
+      "change": 0,
+      "volume": 400,
+      "sector": "Technology Services",
+      "consecutive_days": 1,
+      "last_date": "2026-11-30"
+    },
+    "271A": {
+      "name": "Ｐ−アクセリア",
+      "price": 1500,
+      "change": 0,
+      "volume": 300,
+      "sector": "Technology Services",
+      "consecutive_days": 1,
+      "last_date": "2026-11-30"
+    },
+    "6457": {
+      "name": "グローリー",
+      "price": 5449,
+      "change": -0.31,
+      "volume": 59800,
+      "sector": "Electronic Technology",
+      "consecutive_days": 1,
+      "last_date": "2026-11-30"
+    },
+    "4307": {
+      "name": "野村総合研究所",
+      "price": 6654,
+      "change": -0.55,
+      "volume": 1307900,
+      "sector": "Technology Services",
+      "consecutive_days": 1,
+      "last_date": "2026-11-30"
+    },
+    "3708": {
+      "name": "特種東海製紙",
+      "price": 2243,
+      "change": -2.48,
+      "volume": 30500,
+      "sector": "Process Industries",
+      "consecutive_days": 1,
+      "last_date": "2026-11-30"
+    },
+    "656A": {
+      "name": "ＡＬＬＧＡＮＩＺＥ　ＨＯＬＤＩＮＧＳ",
+      "price": 1281,
+      "change": -6.15,
+      "volume": 426000,
+      "sector": "Technology Services",
+      "consecutive_days": 1,
+      "last_date": "2026-11-30"
+    },
+    "670A": {
+      "name": "Ｐ−インフィニＣ",
+      "price": 1700,
+      "change": 0.0,
+      "volume": 100,
+      "sector": "その他",
+      "consecutive_days": 1,
+      "last_date": "2026-11-30"
+    },
+    "667A": {
+      "name": "ジャパンホームＳ",
+      "price": 1039,
+      "change": 0.0,
+      "volume": 586400,
+      "sector": "Industrial Services",
+      "consecutive_days": 1,
+      "last_date": "2026-11-30"
+    }
+  }
+}
