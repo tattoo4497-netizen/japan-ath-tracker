@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-11-30",
-  "last_updated_time": "14:45",
+  "last_updated": "2026-12-01",
+  "last_updated_time": "03:04",
   "stocks": {
     "NAG:1438": {
       "name": "岐阜造園",
@@ -9,133 +9,106 @@
       "volume": 200,
       "sector": "Commercial Services",
       "consecutive_days": 1,
-      "last_date": "2026-11-30"
+      "last_date": "2026-12-01"
     },
     "6809": {
       "name": "ＴＯＡ",
-      "price": 1924,
-      "change": 6.3,
-      "volume": 276700,
+      "price": 1918,
+      "change": 5.97,
+      "volume": 327600,
       "sector": "Electronic Technology",
       "consecutive_days": 1,
-      "last_date": "2026-11-30"
+      "last_date": "2026-12-01"
     },
-    "3402": {
-      "name": "東レ",
-      "price": 1460.5,
-      "change": 5.0,
-      "volume": 4110300,
-      "sector": "Process Industries",
+    "9960": {
+      "name": "東テク",
+      "price": 4605,
+      "change": 5.86,
+      "volume": 286200,
+      "sector": "Distribution Services",
       "consecutive_days": 1,
-      "last_date": "2026-11-30"
+      "last_date": "2026-12-01"
     },
     "4588": {
       "name": "オンコリスバイオファーマ",
-      "price": 8840,
-      "change": 3.03,
-      "volume": 1229500,
+      "price": 8990,
+      "change": 4.78,
+      "volume": 2309400,
       "sector": "Health Technology",
       "consecutive_days": 1,
-      "last_date": "2026-11-30"
+      "last_date": "2026-12-01"
     },
-    "1939": {
-      "name": "四電工",
-      "price": 2508,
-      "change": 2.96,
-      "volume": 181300,
-      "sector": "Industrial Services",
+    "3402": {
+      "name": "東レ",
+      "price": 1451.5,
+      "change": 4.35,
+      "volume": 11323200,
+      "sector": "Process Industries",
       "consecutive_days": 1,
-      "last_date": "2026-11-30"
+      "last_date": "2026-12-01"
     },
     "367A": {
       "name": "プリモグローバルホールディングス",
-      "price": 3405,
-      "change": 2.71,
-      "volume": 61700,
+      "price": 3390,
+      "change": 2.26,
+      "volume": 75600,
       "sector": "Distribution Services",
       "consecutive_days": 1,
-      "last_date": "2026-11-30"
+      "last_date": "2026-12-01"
+    },
+    "1939": {
+      "name": "四電工",
+      "price": 2491,
+      "change": 2.26,
+      "volume": 238300,
+      "sector": "Industrial Services",
+      "consecutive_days": 1,
+      "last_date": "2026-12-01"
     },
     "4088": {
       "name": "エア・ウォーター",
-      "price": 3240,
-      "change": 2.69,
-      "volume": 216000,
+      "price": 3225,
+      "change": 2.22,
+      "volume": 551900,
       "sector": "Process Industries",
       "consecutive_days": 1,
-      "last_date": "2026-11-30"
-    },
-    "8725": {
-      "name": "ＭＳ＆ＡＤインシュアランスグループホールディングス",
-      "price": 5524,
-      "change": 2.52,
-      "volume": 1895500,
-      "sector": "Finance",
-      "consecutive_days": 1,
-      "last_date": "2026-11-30"
+      "last_date": "2026-12-01"
     },
     "4635": {
       "name": "東京インキ",
-      "price": 2639,
-      "change": 1.73,
-      "volume": 50500,
+      "price": 2633,
+      "change": 1.5,
+      "volume": 61000,
       "sector": "Process Industries",
       "consecutive_days": 1,
-      "last_date": "2026-11-30"
+      "last_date": "2026-12-01"
     },
     "6794": {
       "name": "フォスター電機",
-      "price": 4790,
-      "change": 1.7,
-      "volume": 138900,
+      "price": 4760,
+      "change": 1.06,
+      "volume": 211400,
       "sector": "Consumer Durables",
       "consecutive_days": 1,
-      "last_date": "2026-11-30"
+      "last_date": "2026-12-01"
+    },
+    "8725": {
+      "name": "ＭＳ＆ＡＤインシュアランスグループホールディングス",
+      "price": 5440,
+      "change": 0.97,
+      "volume": 7028300,
+      "sector": "Finance",
+      "consecutive_days": 1,
+      "last_date": "2026-12-01"
     },
     "8158": {
       "name": "ソーダニッカ",
-      "price": 1523,
-      "change": 0.79,
-      "volume": 58300,
+      "price": 1513,
+      "change": 0.13,
+      "volume": 83000,
       "sector": "Distribution Services",
       "consecutive_days": 1,
-      "last_date": "2026-11-30"
-    },
-    "6062": {
-      "name": "チャーム・ケア・コーポレーション",
-      "price": 1966,
-      "change": 0.05,
-      "volume": 231900,
-      "sector": "Health Services",
-      "consecutive_days": 1,
-      "last_date": "2026-11-30"
-    },
-    "7680": {
-      "name": "軽自動車館",
-      "price": 3190,
-      "change": 0,
-      "volume": 200,
-      "sector": "Retail Trade",
-      "consecutive_days": 1,
-      "last_date": "2026-11-30"
-    },
-    "1438": {
-      "name": "岐阜造園",
-      "price": 2759,
-      "change": 0,
-      "volume": 19400,
-      "sector": "Commercial Services",
-      "consecutive_days": 1,
-      "last_date": "2026-11-30"
-    },
-    "507A": {
-      "name": "Ｐ−デジタルナレッジ",
-      "price": 2156,
-      "change": 0,
-      "volume": 400,
-      "sector": "Technology Services",
-      "consecutive_days": 1,
-      "last_date": "2026-11-30"
+      "last_date": "2026-12-01"
     },
     "271A": {
       "name": "Ｐ−アクセリア",
@@ -144,61 +117,97 @@
       "volume": 300,
       "sector": "Technology Services",
       "consecutive_days": 1,
-      "last_date": "2026-11-30"
+      "last_date": "2026-12-01"
     },
-    "6457": {
-      "name": "グローリー",
-      "price": 5449,
-      "change": -0.31,
-      "volume": 59800,
-      "sector": "Electronic Technology",
+    "6062": {
+      "name": "チャーム・ケア・コーポレーション",
+      "price": 1965,
+      "change": 0,
+      "volume": 292200,
+      "sector": "Health Services",
       "consecutive_days": 1,
-      "last_date": "2026-11-30"
+      "last_date": "2026-12-01"
+    },
+    "507A": {
+      "name": "Ｐ−デジタルナレッジ",
+      "price": 2156,
+      "change": 0,
+      "volume": 400,
+      "sector": "Technology Services",
+      "consecutive_days": 1,
+      "last_date": "2026-12-01"
+    },
+    "1438": {
+      "name": "岐阜造園",
+      "price": 2759,
+      "change": 0,
+      "volume": 21500,
+      "sector": "Commercial Services",
+      "consecutive_days": 1,
+      "last_date": "2026-12-01"
+    },
+    "7680": {
+      "name": "軽自動車館",
+      "price": 3190,
+      "change": 0,
+      "volume": 200,
+      "sector": "Retail Trade",
+      "consecutive_days": 1,
+      "last_date": "2026-12-01"
     },
     "4307": {
       "name": "野村総合研究所",
-      "price": 6654,
-      "change": -0.55,
-      "volume": 1307900,
+      "price": 6689,
+      "change": -0.03,
+      "volume": 3178200,
       "sector": "Technology Services",
       "consecutive_days": 1,
-      "last_date": "2026-11-30"
+      "last_date": "2026-12-01"
+    },
+    "6457": {
+      "name": "グローリー",
+      "price": 5451,
+      "change": -0.27,
+      "volume": 137200,
+      "sector": "Electronic Technology",
+      "consecutive_days": 1,
+      "last_date": "2026-12-01"
     },
     "3708": {
       "name": "特種東海製紙",
-      "price": 2243,
-      "change": -2.48,
-      "volume": 30500,
+      "price": 2241,
+      "change": -2.57,
+      "volume": 53600,
       "sector": "Process Industries",
       "consecutive_days": 1,
-      "last_date": "2026-11-30"
+      "last_date": "2026-12-01"
     },
     "656A": {
       "name": "ＡＬＬＧＡＮＩＺＥ　ＨＯＬＤＩＮＧＳ",
-      "price": 1281,
-      "change": -6.15,
-      "volume": 426000,
+      "price": 1329,
+      "change": -2.64,
+      "volume": 484400,
       "sector": "Technology Services",
       "consecutive_days": 1,
-      "last_date": "2026-11-30"
+      "last_date": "2026-12-01"
+    },
+    "667A": {
+      "name": "ジャパンホームＳ",
+      "price": 1007,
+      "change": 0.0,
+      "volume": 637000,
+      "sector": "Industrial Services",
+      "consecutive_days": 1,
+      "last_date": "2026-12-01"
     },
     "670A": {
       "name": "Ｐ−インフィニＣ",
       "price": 1700,
       "change": 0.0,
       "volume": 100,
-      "sector": "その他",
+      "sector": "Technology Services",
       "consecutive_days": 1,
-      "last_date": "2026-11-30"
-    },
-    "667A": {
-      "name": "ジャパンホームＳ",
-      "price": 1039,
-      "change": 0.0,
-      "volume": 586400,
-      "sector": "Industrial Services",
-      "consecutive_days": 1,
-      "last_date": "2026-11-30"
+      "last_date": "2026-12-01"
     }
   }
 }
