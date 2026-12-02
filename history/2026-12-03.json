@@ -1,0 +1,195 @@
+{
+  "last_updated": "2026-12-03",
+  "last_updated_time": "04:43",
+  "stocks": {
+    "FSE:4059": {
+      "name": "まぐまぐ",
+      "price": 274,
+      "change": 6.61,
+      "volume": 100,
+      "sector": "Technology Services",
+      "consecutive_days": 1,
+      "last_date": "2026-12-03"
+    },
+    "6532": {
+      "name": "ベイカレント",
+      "price": 14455,
+      "change": 4.11,
+      "volume": 1661300,
+      "sector": "Commercial Services",
+      "consecutive_days": 1,
+      "last_date": "2026-12-03"
+    },
+    "7678": {
+      "name": "あさくま",
+      "price": 4490,
+      "change": 3.7,
+      "volume": 25700,
+      "sector": "Consumer Services",
+      "consecutive_days": 1,
+      "last_date": "2026-12-03"
+    },
+    "9861": {
+      "name": "吉野家ホールディングス",
+      "price": 5136,
+      "change": 3.36,
+      "volume": 510600,
+      "sector": "Consumer Services",
+      "consecutive_days": 1,
+      "last_date": "2026-12-03"
+    },
+    "6820": {
+      "name": "アイコム",
+      "price": 4580,
+      "change": 2.81,
+      "volume": 44000,
+      "sector": "Electronic Technology",
+      "consecutive_days": 1,
+      "last_date": "2026-12-03"
+    },
+    "9616": {
+      "name": "共立メンテナンス",
+      "price": 4095,
+      "change": 2.73,
+      "volume": 501600,
+      "sector": "Consumer Services",
+      "consecutive_days": 1,
+      "last_date": "2026-12-03"
+    },
+    "3087": {
+      "name": "ドトール・日レスホールディングス",
+      "price": 4235,
+      "change": 2.42,
+      "volume": 143200,
+      "sector": "Consumer Services",
+      "consecutive_days": 1,
+      "last_date": "2026-12-03"
+    },
+    "1939": {
+      "name": "四電工",
+      "price": 2532,
+      "change": 1.77,
+      "volume": 188500,
+      "sector": "Industrial Services",
+      "consecutive_days": 1,
+      "last_date": "2026-12-03"
+    },
+    "4526": {
+      "name": "理研ビタミン",
+      "price": 3850,
+      "change": 1.72,
+      "volume": 69600,
+      "sector": "Consumer Non-Durables",
+      "consecutive_days": 1,
+      "last_date": "2026-12-03"
+    },
+    "4684": {
+      "name": "オービック",
+      "price": 6524,
+      "change": 1.59,
+      "volume": 1654200,
+      "sector": "Technology Services",
+      "consecutive_days": 1,
+      "last_date": "2026-12-03"
+    },
+    "9960": {
+      "name": "東テク",
+      "price": 4715,
+      "change": 1.51,
+      "volume": 142900,
+      "sector": "Distribution Services",
+      "consecutive_days": 1,
+      "last_date": "2026-12-03"
+    },
+    "4972": {
+      "name": "綜研化学",
+      "price": 5890,
+      "change": 1.2,
+      "volume": 79800,
+      "sector": "Process Industries",
+      "consecutive_days": 1,
+      "last_date": "2026-12-03"
+    },
+    "6457": {
+      "name": "グローリー",
+      "price": 5474,
+      "change": 0.87,
+      "volume": 181400,
+      "sector": "Electronic Technology",
+      "consecutive_days": 1,
+      "last_date": "2026-12-03"
+    },
+    "271A": {
+      "name": "Ｐ−アクセリア",
+      "price": 1500,
+      "change": 0,
+      "volume": 300,
+      "sector": "Technology Services",
+      "consecutive_days": 1,
+      "last_date": "2026-12-03"
+    },
+    "670A": {
+      "name": "Ｐ−インフィニＣ",
+      "price": 1700,
+      "change": 0,
+      "volume": 500,
+      "sector": "Technology Services",
+      "consecutive_days": 1,
+      "last_date": "2026-12-03"
+    },
+    "507A": {
+      "name": "Ｐ−デジタルナレッジ",
+      "price": 2156,
+      "change": 0,
+      "volume": 400,
+      "sector": "Technology Services",
+      "consecutive_days": 1,
+      "last_date": "2026-12-03"
+    },
+    "7680": {
+      "name": "軽自動車館",
+      "price": 3190,
+      "change": 0,
+      "volume": 200,
+      "sector": "Retail Trade",
+      "consecutive_days": 1,
+      "last_date": "2026-12-03"
+    },
+    "8158": {
+      "name": "ソーダニッカ",
+      "price": 1558,
+      "change": -0.57,
+      "volume": 92900,
+      "sector": "Distribution Services",
+      "consecutive_days": 1,
+      "last_date": "2026-12-03"
+    },
+    "7296": {
+      "name": "エフ・シー・シー",
+      "price": 4300,
+      "change": -0.58,
+      "volume": 75900,
+      "sector": "Producer Manufacturing",
+      "consecutive_days": 1,
+      "last_date": "2026-12-03"
+    },
+    "7504": {
+      "name": "高速",
+      "price": 5870,
+      "change": -1.34,
+      "volume": 69200,
+      "sector": "Process Industries",
+      "consecutive_days": 1,
+      "last_date": "2026-12-03"
+    },
+    "8766": {
+      "name": "東京海上ホールディングス",
+      "price": 597.8,
+      "change": -2.54,
+      "volume": 110811500,
+      "sector": "Finance",
+      "consecutive_days": 1,
+      "last_date": "2026-12-03"
+    }
+  }
+}
