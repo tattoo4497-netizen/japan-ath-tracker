@@ -1,0 +1,240 @@
+{
+  "last_updated": "2026-12-09",
+  "last_updated_time": "18:05",
+  "stocks": {
+    "4972": {
+      "name": "綜研化学",
+      "price": 6190,
+      "change": 5.27,
+      "volume": 113500,
+      "sector": "Process Industries",
+      "consecutive_days": 1,
+      "last_date": "2026-12-09"
+    },
+    "6532": {
+      "name": "ベイカレント",
+      "price": 15525,
+      "change": 4.37,
+      "volume": 3009600,
+      "sector": "Commercial Services",
+      "consecutive_days": 1,
+      "last_date": "2026-12-09"
+    },
+    "4373": {
+      "name": "シンプレクス・ホールディングス",
+      "price": 1354,
+      "change": 3.75,
+      "volume": 1136500,
+      "sector": "Technology Services",
+      "consecutive_days": 1,
+      "last_date": "2026-12-09"
+    },
+    "NAG:9357": {
+      "name": "名港海運",
+      "price": 2810,
+      "change": 3.27,
+      "volume": 7500,
+      "sector": "Transportation",
+      "consecutive_days": 1,
+      "last_date": "2026-12-09"
+    },
+    "367A": {
+      "name": "プリモグローバルホールディングス",
+      "price": 3590,
+      "change": 3.01,
+      "volume": 63800,
+      "sector": "Distribution Services",
+      "consecutive_days": 1,
+      "last_date": "2026-12-09"
+    },
+    "9766": {
+      "name": "コナミグループ",
+      "price": 31970,
+      "change": 2.9,
+      "volume": 657900,
+      "sector": "Technology Services",
+      "consecutive_days": 1,
+      "last_date": "2026-12-09"
+    },
+    "2820": {
+      "name": "やまみ",
+      "price": 8770,
+      "change": 2.69,
+      "volume": 32000,
+      "sector": "Consumer Non-Durables",
+      "consecutive_days": 1,
+      "last_date": "2026-12-09"
+    },
+    "4258": {
+      "name": "網屋",
+      "price": 8050,
+      "change": 2.55,
+      "volume": 371000,
+      "sector": "Technology Services",
+      "consecutive_days": 1,
+      "last_date": "2026-12-09"
+    },
+    "9735": {
+      "name": "セコム",
+      "price": 7872,
+      "change": 2.46,
+      "volume": 2005000,
+      "sector": "Commercial Services",
+      "consecutive_days": 1,
+      "last_date": "2026-12-09"
+    },
+    "9616": {
+      "name": "共立メンテナンス",
+      "price": 4198,
+      "change": 2.22,
+      "volume": 523000,
+      "sector": "Consumer Services",
+      "consecutive_days": 1,
+      "last_date": "2026-12-09"
+    },
+    "4307": {
+      "name": "野村総合研究所",
+      "price": 7484,
+      "change": 2.13,
+      "volume": 3246200,
+      "sector": "Technology Services",
+      "consecutive_days": 1,
+      "last_date": "2026-12-09"
+    },
+    "2331": {
+      "name": "ＡＬＳＯＫ",
+      "price": 1496.5,
+      "change": 1.98,
+      "volume": 2810400,
+      "sector": "Commercial Services",
+      "consecutive_days": 1,
+      "last_date": "2026-12-09"
+    },
+    "522A": {
+      "name": "Ｐ−ＣＯＥＬ",
+      "price": 3020,
+      "change": 1.68,
+      "volume": 400,
+      "sector": "Technology Services",
+      "consecutive_days": 1,
+      "last_date": "2026-12-09"
+    },
+    "2705": {
+      "name": "大戸屋ホールディングス",
+      "price": 12040,
+      "change": 1.6,
+      "volume": 42800,
+      "sector": "Consumer Services",
+      "consecutive_days": 1,
+      "last_date": "2026-12-09"
+    },
+    "4684": {
+      "name": "オービック",
+      "price": 6855,
+      "change": 1.48,
+      "volume": 1536600,
+      "sector": "Technology Services",
+      "consecutive_days": 1,
+      "last_date": "2026-12-09"
+    },
+    "7516": {
+      "name": "コーナン商事",
+      "price": 4965,
+      "change": 1.33,
+      "volume": 76700,
+      "sector": "Retail Trade",
+      "consecutive_days": 1,
+      "last_date": "2026-12-09"
+    },
+    "8060": {
+      "name": "キヤノンマーケティングジャパン",
+      "price": 4397,
+      "change": 1.29,
+      "volume": 520800,
+      "sector": "Distribution Services",
+      "consecutive_days": 1,
+      "last_date": "2026-12-09"
+    },
+    "8057": {
+      "name": "内田洋行",
+      "price": 2740,
+      "change": 0.18,
+      "volume": 190600,
+      "sector": "Producer Manufacturing",
+      "consecutive_days": 1,
+      "last_date": "2026-12-09"
+    },
+    "507A": {
+      "name": "Ｐ−デジタルナレッジ",
+      "price": 2156,
+      "change": 0,
+      "volume": 400,
+      "sector": "Technology Services",
+      "consecutive_days": 1,
+      "last_date": "2026-12-09"
+    },
+    "7680": {
+      "name": "軽自動車館",
+      "price": 3190,
+      "change": 0,
+      "volume": 200,
+      "sector": "Retail Trade",
+      "consecutive_days": 1,
+      "last_date": "2026-12-09"
+    },
+    "670A": {
+      "name": "Ｐ−インフィニＣ",
+      "price": 1700,
+      "change": 0,
+      "volume": 500,
+      "sector": "Technology Services",
+      "consecutive_days": 1,
+      "last_date": "2026-12-09"
+    },
+    "6062": {
+      "name": "チャーム・ケア・コーポレーション",
+      "price": 1967,
+      "change": 0,
+      "volume": 295600,
+      "sector": "Health Services",
+      "consecutive_days": 1,
+      "last_date": "2026-12-09"
+    },
+    "1438": {
+      "name": "岐阜造園",
+      "price": 2759,
+      "change": -0.04,
+      "volume": 21800,
+      "sector": "Commercial Services",
+      "consecutive_days": 1,
+      "last_date": "2026-12-09"
+    },
+    "SAPSE:9335": {
+      "name": "Ｓ−テクノＣ",
+      "price": 600,
+      "change": 0.0,
+      "volume": 100,
+      "sector": "Industrial Services",
+      "consecutive_days": 1,
+      "last_date": "2026-12-09"
+    },
+    "673A": {
+      "name": "Ｇ−ＮＯＴＡ",
+      "price": 1176,
+      "change": 0.0,
+      "volume": 6384600,
+      "sector": "Consumer Services",
+      "consecutive_days": 1,
+      "last_date": "2026-12-09"
+    },
+    "672A": {
+      "name": "Ｐ−ＧＩＮＺＡ",
+      "price": 2665,
+      "change": 0.0,
+      "volume": 100,
+      "sector": "Industrial Services",
+      "consecutive_days": 1,
+      "last_date": "2026-12-09"
+    }
+  }
+}
