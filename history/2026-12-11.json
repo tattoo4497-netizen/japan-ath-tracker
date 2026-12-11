@@ -1,0 +1,159 @@
+{
+  "last_updated": "2026-12-11",
+  "last_updated_time": "22:15",
+  "stocks": {
+    "657A": {
+      "name": "ＨＩＪＯＪＯ　ＰＡＲＴＮＥＲＳ",
+      "price": 659,
+      "change": 17.89,
+      "volume": 143100,
+      "sector": "Finance",
+      "consecutive_days": 1,
+      "last_date": "2026-12-11"
+    },
+    "9632": {
+      "name": "スバル興業",
+      "price": 6950,
+      "change": 16.81,
+      "volume": 12700,
+      "sector": "Transportation",
+      "consecutive_days": 1,
+      "last_date": "2026-12-11"
+    },
+    "NAG:377A": {
+      "name": "エージェントＩＧホールディングス",
+      "price": 1450,
+      "change": 5.45,
+      "volume": 1600,
+      "sector": "Miscellaneous",
+      "consecutive_days": 1,
+      "last_date": "2026-12-11"
+    },
+    "4972": {
+      "name": "綜研化学",
+      "price": 6920,
+      "change": 5.17,
+      "volume": 328800,
+      "sector": "Process Industries",
+      "consecutive_days": 1,
+      "last_date": "2026-12-11"
+    },
+    "2349": {
+      "name": "エヌアイデイ",
+      "price": 2745,
+      "change": 4.77,
+      "volume": 9800,
+      "sector": "Technology Services",
+      "consecutive_days": 1,
+      "last_date": "2026-12-11"
+    },
+    "7678": {
+      "name": "あさくま",
+      "price": 4610,
+      "change": 3.6,
+      "volume": 34200,
+      "sector": "Consumer Services",
+      "consecutive_days": 1,
+      "last_date": "2026-12-11"
+    },
+    "522A": {
+      "name": "Ｐ−ＣＯＥＬ",
+      "price": 3020,
+      "change": 1.68,
+      "volume": 400,
+      "sector": "Technology Services",
+      "consecutive_days": 1,
+      "last_date": "2026-12-11"
+    },
+    "4439": {
+      "name": "東名",
+      "price": 1292,
+      "change": 1.33,
+      "volume": 52900,
+      "sector": "Technology Services",
+      "consecutive_days": 1,
+      "last_date": "2026-12-11"
+    },
+    "1438": {
+      "name": "岐阜造園",
+      "price": 2761,
+      "change": 0,
+      "volume": 2800,
+      "sector": "Commercial Services",
+      "consecutive_days": 1,
+      "last_date": "2026-12-11"
+    },
+    "670A": {
+      "name": "Ｐ−インフィニＣ",
+      "price": 1700,
+      "change": 0,
+      "volume": 500,
+      "sector": "Technology Services",
+      "consecutive_days": 1,
+      "last_date": "2026-12-11"
+    },
+    "507A": {
+      "name": "Ｐ−デジタルナレッジ",
+      "price": 2156,
+      "change": 0,
+      "volume": 400,
+      "sector": "Technology Services",
+      "consecutive_days": 1,
+      "last_date": "2026-12-11"
+    },
+    "6062": {
+      "name": "チャーム・ケア・コーポレーション",
+      "price": 1967,
+      "change": -0.05,
+      "volume": 429500,
+      "sector": "Health Services",
+      "consecutive_days": 1,
+      "last_date": "2026-12-11"
+    },
+    "6809": {
+      "name": "ＴＯＡ",
+      "price": 1968,
+      "change": -0.51,
+      "volume": 158900,
+      "sector": "Electronic Technology",
+      "consecutive_days": 1,
+      "last_date": "2026-12-11"
+    },
+    "6744": {
+      "name": "能美防災",
+      "price": 4995,
+      "change": -1.28,
+      "volume": 124500,
+      "sector": "Electronic Technology",
+      "consecutive_days": 1,
+      "last_date": "2026-12-11"
+    },
+    "674A": {
+      "name": "Ｇ−ＢＥＹＯＮＴ",
+      "price": 2557,
+      "change": 0.0,
+      "volume": 1498600,
+      "sector": "その他",
+      "consecutive_days": 1,
+      "last_date": "2026-12-11"
+    },
+    "SAPSE:9335": {
+      "name": "Ｓ−テクノＣ",
+      "price": 600,
+      "change": 0.0,
+      "volume": 100,
+      "sector": "Industrial Services",
+      "consecutive_days": 1,
+      "last_date": "2026-12-11"
+    },
+    "672A": {
+      "name": "Ｐ−ＧＩＮＺＡ",
+      "price": 2665,
+      "change": 0.0,
+      "volume": 100,
+      "sector": "Industrial Services",
+      "consecutive_days": 1,
+      "last_date": "2026-12-11"
+    }
+  }
+}
