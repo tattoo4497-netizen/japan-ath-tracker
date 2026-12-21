@@ -1,13 +1,22 @@
 {
   "last_updated": "2026-12-21",
-  "last_updated_time": "12:38",
+  "last_updated_time": "20:26",
   "stocks": {
     "6159": {
       "name": "ミクロン精密",
-      "price": 3855,
-      "change": 22.19,
-      "volume": 26700,
+      "price": 3800,
+      "change": 20.44,
+      "volume": 46200,
       "sector": "Producer Manufacturing",
+      "consecutive_days": 1,
+      "last_date": "2026-12-21"
+    },
+    "NAG:680A": {
+      "name": "パイフォトニクス",
+      "price": 1550,
+      "change": 19.88,
+      "volume": 168600,
+      "sector": "Electronic Technology",
       "consecutive_days": 1,
       "last_date": "2026-12-21"
     },
@@ -15,8 +24,26 @@
       "name": "ＨＩＪＯＪＯ　ＰＡＲＴＮＥＲＳ",
       "price": 906,
       "change": 19.84,
-      "volume": 5048200,
+      "volume": 5098000,
       "sector": "Finance",
+      "consecutive_days": 1,
+      "last_date": "2026-12-21"
+    },
+    "NAG:687A": {
+      "name": "コスモルート",
+      "price": 760,
+      "change": 15.15,
+      "volume": 349800,
+      "sector": "Technology Services",
+      "consecutive_days": 1,
+      "last_date": "2026-12-21"
+    },
+    "6145": {
+      "name": "日特エンジニアリング",
+      "price": 6420,
+      "change": 14.03,
+      "volume": 884500,
+      "sector": "Producer Manufacturing",
       "consecutive_days": 1,
       "last_date": "2026-12-21"
     },
@@ -38,66 +65,57 @@
       "consecutive_days": 1,
       "last_date": "2026-12-21"
     },
+    "688A": {
+      "name": "コネクティ",
+      "price": 1562,
+      "change": 9.23,
+      "volume": 391300,
+      "sector": "Technology Services",
+      "consecutive_days": 1,
+      "last_date": "2026-12-21"
+    },
     "3040": {
       "name": "ソリトンシステムズ",
-      "price": 3815,
-      "change": 10.74,
-      "volume": 417200,
-      "sector": "Technology Services",
-      "consecutive_days": 1,
-      "last_date": "2026-12-21"
-    },
-    "NAG:680A": {
-      "name": "パイフォトニクス",
-      "price": 1399,
-      "change": 8.2,
-      "volume": 87200,
-      "sector": "Electronic Technology",
-      "consecutive_days": 1,
-      "last_date": "2026-12-21"
-    },
-    "4258": {
-      "name": "網屋",
-      "price": 9320,
-      "change": 7.25,
-      "volume": 201000,
-      "sector": "Technology Services",
-      "consecutive_days": 1,
-      "last_date": "2026-12-21"
-    },
-    "6145": {
-      "name": "日特エンジニアリング",
-      "price": 6020,
-      "change": 6.93,
-      "volume": 305200,
-      "sector": "Producer Manufacturing",
-      "consecutive_days": 1,
-      "last_date": "2026-12-21"
-    },
-    "6532": {
-      "name": "ベイカレント",
-      "price": 15720,
-      "change": 5.86,
-      "volume": 857400,
-      "sector": "Commercial Services",
-      "consecutive_days": 1,
-      "last_date": "2026-12-21"
-    },
-    "3968": {
-      "name": "セグエグループ",
-      "price": 1043,
-      "change": 4.3,
-      "volume": 668200,
+      "price": 3710,
+      "change": 7.69,
+      "volume": 717800,
       "sector": "Technology Services",
       "consecutive_days": 1,
       "last_date": "2026-12-21"
     },
     "677A": {
       "name": "ＦＯＬＩＯホールディングス",
-      "price": 750,
-      "change": 4.17,
-      "volume": 267900,
+      "price": 775,
+      "change": 7.64,
+      "volume": 474000,
       "sector": "Technology Services",
+      "consecutive_days": 1,
+      "last_date": "2026-12-21"
+    },
+    "6532": {
+      "name": "ベイカレント",
+      "price": 15730,
+      "change": 5.93,
+      "volume": 1631200,
+      "sector": "Commercial Services",
+      "consecutive_days": 1,
+      "last_date": "2026-12-21"
+    },
+    "4258": {
+      "name": "網屋",
+      "price": 9170,
+      "change": 5.52,
+      "volume": 370300,
+      "sector": "Technology Services",
+      "consecutive_days": 1,
+      "last_date": "2026-12-21"
+    },
+    "7228": {
+      "name": "デイトナ",
+      "price": 4695,
+      "change": 4.1,
+      "volume": 7200,
+      "sector": "Consumer Durables",
       "consecutive_days": 1,
       "last_date": "2026-12-21"
     },
@@ -105,17 +123,53 @@
       "name": "ノースサンド",
       "price": 3300,
       "change": 3.12,
-      "volume": 453200,
+      "volume": 859700,
       "sector": "Technology Services",
       "consecutive_days": 1,
       "last_date": "2026-12-21"
     },
-    "4684": {
-      "name": "オービック",
-      "price": 6912,
-      "change": 1.78,
-      "volume": 512700,
+    "1793": {
+      "name": "大本組",
+      "price": 2237,
+      "change": 2.76,
+      "volume": 4500,
+      "sector": "Industrial Services",
+      "consecutive_days": 1,
+      "last_date": "2026-12-21"
+    },
+    "367A": {
+      "name": "プリモグローバルホールディングス",
+      "price": 3750,
+      "change": 2.74,
+      "volume": 52700,
+      "sector": "Distribution Services",
+      "consecutive_days": 1,
+      "last_date": "2026-12-21"
+    },
+    "3968": {
+      "name": "セグエグループ",
+      "price": 1027,
+      "change": 2.7,
+      "volume": 1052100,
       "sector": "Technology Services",
+      "consecutive_days": 1,
+      "last_date": "2026-12-21"
+    },
+    "1982": {
+      "name": "日比谷総合設備",
+      "price": 3465,
+      "change": 2.36,
+      "volume": 81500,
+      "sector": "Industrial Services",
+      "consecutive_days": 1,
+      "last_date": "2026-12-21"
+    },
+    "7235": {
+      "name": "東京ラヂエーター製造",
+      "price": 1861,
+      "change": 2.08,
+      "volume": 21800,
+      "sector": "Producer Manufacturing",
       "consecutive_days": 1,
       "last_date": "2026-12-21"
     },
@@ -128,30 +182,39 @@
       "consecutive_days": 1,
       "last_date": "2026-12-21"
     },
-    "7228": {
-      "name": "デイトナ",
-      "price": 4585,
-      "change": 1.66,
-      "volume": 3200,
-      "sector": "Consumer Durables",
+    "4684": {
+      "name": "オービック",
+      "price": 6898,
+      "change": 1.58,
+      "volume": 1157900,
+      "sector": "Technology Services",
       "consecutive_days": 1,
       "last_date": "2026-12-21"
     },
-    "3774": {
-      "name": "インターネットイニシアティブ",
-      "price": 4345,
-      "change": 1.61,
-      "volume": 340000,
-      "sector": "Communications",
+    "1980": {
+      "name": "ダイダン",
+      "price": 3930,
+      "change": 1.55,
+      "volume": 538600,
+      "sector": "Industrial Services",
       "consecutive_days": 1,
       "last_date": "2026-12-21"
     },
-    "7235": {
-      "name": "東京ラヂエーター製造",
-      "price": 1847,
-      "change": 1.32,
-      "volume": 12100,
-      "sector": "Producer Manufacturing",
+    "4901": {
+      "name": "富士フイルムホールディングス",
+      "price": 4012,
+      "change": 1.42,
+      "volume": 3129500,
+      "sector": "Health Technology",
+      "consecutive_days": 1,
+      "last_date": "2026-12-21"
+    },
+    "8158": {
+      "name": "ソーダニッカ",
+      "price": 1626,
+      "change": 1.37,
+      "volume": 175000,
+      "sector": "Distribution Services",
       "consecutive_days": 1,
       "last_date": "2026-12-21"
     },
@@ -159,35 +222,26 @@
       "name": "エフアンドエム",
       "price": 3370,
       "change": 1.2,
-      "volume": 16300,
+      "volume": 38800,
       "sector": "Commercial Services",
       "consecutive_days": 1,
       "last_date": "2026-12-21"
     },
-    "674A": {
-      "name": "ＢＥＹＯＮＴ",
-      "price": 3320,
-      "change": 0.61,
-      "volume": 2144900,
-      "sector": "Technology Services",
+    "2705": {
+      "name": "大戸屋ホールディングス",
+      "price": 12740,
+      "change": 0.79,
+      "volume": 51900,
+      "sector": "Consumer Services",
       "consecutive_days": 1,
       "last_date": "2026-12-21"
     },
-    "1980": {
-      "name": "ダイダン",
-      "price": 3890,
-      "change": 0.52,
-      "volume": 217200,
-      "sector": "Industrial Services",
-      "consecutive_days": 1,
-      "last_date": "2026-12-21"
-    },
-    "1960": {
-      "name": "サンテック",
-      "price": 1966,
-      "change": 0.31,
-      "volume": 34000,
-      "sector": "Industrial Services",
+    "3774": {
+      "name": "インターネットイニシアティブ",
+      "price": 4304,
+      "change": 0.65,
+      "volume": 720100,
+      "sector": "Communications",
       "consecutive_days": 1,
       "last_date": "2026-12-21"
     },
@@ -195,34 +249,25 @@
       "name": "能美防災",
       "price": 5200,
       "change": 0.19,
-      "volume": 35000,
+      "volume": 83700,
       "sector": "Electronic Technology",
-      "consecutive_days": 1,
-      "last_date": "2026-12-21"
-    },
-    "8158": {
-      "name": "ソーダニッカ",
-      "price": 1607,
-      "change": 0.19,
-      "volume": 96500,
-      "sector": "Distribution Services",
       "consecutive_days": 1,
       "last_date": "2026-12-21"
     },
     "9632": {
       "name": "スバル興業",
-      "price": 7800,
-      "change": 0.13,
-      "volume": 30800,
+      "price": 7790,
+      "change": 0,
+      "volume": 123200,
       "sector": "Transportation",
       "consecutive_days": 1,
       "last_date": "2026-12-21"
     },
     "1438": {
       "name": "岐阜造園",
-      "price": 2764,
-      "change": 0.04,
-      "volume": 2800,
+      "price": 2763,
+      "change": 0,
+      "volume": 6800,
       "sector": "Commercial Services",
       "consecutive_days": 1,
       "last_date": "2026-12-21"
@@ -231,59 +276,59 @@
       "name": "インテリジェント　ウェイブ",
       "price": 3605,
       "change": -0.14,
-      "volume": 251700,
+      "volume": 444500,
       "sector": "Technology Services",
       "consecutive_days": 1,
       "last_date": "2026-12-21"
     },
-    "2705": {
-      "name": "大戸屋ホールディングス",
-      "price": 12550,
-      "change": -0.71,
-      "volume": 36000,
-      "sector": "Consumer Services",
+    "1960": {
+      "name": "サンテック",
+      "price": 1940,
+      "change": -1.02,
+      "volume": 52500,
+      "sector": "Industrial Services",
       "consecutive_days": 1,
       "last_date": "2026-12-21"
     },
     "4635": {
       "name": "東京インキ",
-      "price": 2677,
-      "change": -2.26,
-      "volume": 24300,
+      "price": 2698,
+      "change": -1.5,
+      "volume": 40400,
       "sector": "Process Industries",
+      "consecutive_days": 1,
+      "last_date": "2026-12-21"
+    },
+    "674A": {
+      "name": "ＢＥＹＯＮＴ",
+      "price": 3250,
+      "change": -1.52,
+      "volume": 2918200,
+      "sector": "Technology Services",
       "consecutive_days": 1,
       "last_date": "2026-12-21"
     },
     "7678": {
       "name": "あさくま",
-      "price": 4600,
-      "change": -3.46,
-      "volume": 33700,
+      "price": 4455,
+      "change": -6.51,
+      "volume": 74700,
       "sector": "Consumer Services",
-      "consecutive_days": 1,
-      "last_date": "2026-12-21"
-    },
-    "SAPSE:9335": {
-      "name": "Ｓ−テクノＣ",
-      "price": 600,
-      "change": 0.0,
-      "volume": 100,
-      "sector": "Industrial Services",
-      "consecutive_days": 1,
-      "last_date": "2026-12-21"
-    },
-    "NAG:687A": {
-      "name": "コスモルート",
-      "price": 726,
-      "change": 0.0,
-      "volume": 270400,
-      "sector": "Technology Services",
       "consecutive_days": 1,
       "last_date": "2026-12-21"
     },
     "716A": {
       "name": "Ｐ−ランドピア",
       "price": 185,
+      "change": 0.0,
+      "volume": 100,
+      "sector": "Industrial Services",
+      "consecutive_days": 1,
+      "last_date": "2026-12-21"
+    },
+    "SAPSE:9335": {
+      "name": "Ｓ−テクノＣ",
+      "price": 600,
       "change": 0.0,
       "volume": 100,
       "sector": "Industrial Services",
